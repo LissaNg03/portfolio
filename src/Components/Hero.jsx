@@ -40,14 +40,15 @@ export default function Hero() {
 				</div>
 			</article>
 			<img
-				src="/images/ChatGPT Image Apr 9, 2025, 11_21_49 PM.png"
+				src={`${import.meta.env.BASE_URL}images/ChatGPT Image Apr 9, 2025, 11_21_49 PM.png`}
 				alt="hero_picture"
 				className="w-1/2 mobL:hidden aspect-square absolute object-cover right-[20px] top-[10%] rounded-full rounded-tr-none select-none"
 			/>
 			<div className="bg-transparent select-none  p-2 h-full w-full max-mobL:hidden absolute object-cover left-[10%] bottom-[-10%] flex justify-end items-start">
 				<div className="relative select-none max-h-[970px] bg-transparent p-2 w-full h-full">
 					<img
-						src="/images/InShot_20250630_183019527.png"
+						src={`${import.meta.env.BASE_URL}images/InShot_20250630_183019527.png`}
+
 						className="translate-x-[10%] object-cover max-lg:translate-y-[10%] max-sm:translate-y-[20%]"
 						alt="hero_background"
 					/>
