@@ -1,0 +1,277 @@
+/** @format */
+/** @format */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Libertinus+Mono&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+	scroll-behavior: "smooth";
+}
+*::-webkit-scrollbar {
+	width: 0;
+	height: 0;
+}
+
+.reset-style {
+	all: unset;
+}
+
+@layer base {
+	body {
+		@apply font-body scroll-smooth dark:bg-slate-500;
+	}
+	aside {
+		@apply font-body scrollbar-thin scrollbar-track-gray-200;
+	}
+}
+
+@layer components {
+	#root {
+		@apply dark:bg-slate-900;
+	}
+
+	#top-nav ul li {
+		@apply flex flex-col bg-[#dbdcde] dark:bg-[#141b3f] dark:text-white w-full border-b-2 border-b-black dark:border-b-white;
+	}
+	#top-nav ul li a {
+		@apply flex flex-col  text-lg p-3 no-underline hover:bg-black dark:hover:bg-[#dbdcde] dark:hover:text-slate-900 transition-all duration-300 w-full hover:text-white;
+	}
+
+	#contact > * {
+		@apply mt-3;
+	}
+
+	.overallSlideCont {
+		@apply bg-[#dbdcde] dark:bg-[#141b3f]  flex justify-between items-center social-icons w-[168.6px]  overflow-hidden relative;
+	}
+
+	.slideConts {
+		@apply h-full transform  transition-all duration-200 flex gap-3 justify-center social-icons  p-2 w-[168.6px] animate-slideLeft;
+	}
+
+	.active span {
+		@apply border-[dodgerblue] pb-[2px];
+	}
+	.workSection {
+		@apply h-fit max-mobL:min-h-screen max-mobL:h-fit  p-10 flex flex-col justify-center items-start gap-4  tracking-wide;
+	}
+
+	.input-form input,
+	.input-form textarea {
+		@apply p-2 outline-none resize-none rounded-lg dark:bg-slate-200;
+	}
+
+	.social-icons > a > i {
+		@apply text-[2rem];
+	}
+
+	.active {
+		@apply text-[dodgerblue];
+	}
+	.activeEdBtn {
+		@apply bg-[dodgerblue];
+	}
+	footer {
+		@apply font-quicksand;
+	}
+	aside {
+		@apply duration-300 py-10 overflow-y-auto   max-md:left-[-30%] w-[30%] h-screen bg-slate-300 flex flex-col justify-start gap-3 items-center absolute left-0;
+	}
+	.underline {
+		@apply absolute bottom-0 left-[50%] translate-x-[-50%] h-[2px] w-0 bg-[dodgerblue] transition-[width] duration-200 group-[.active]:w-full group-hover:w-full;
+	}
+	.about-boxes {
+		@apply bg-white w-[25%] flex flex-col gap-5 justify-center aspect-square p-5 border-b-4 max-md:w-[30%] max-mobL:w-full max-mobL:aspect-video;
+	}
+	section {
+		@apply max-mobL:h-fit bg-[#dbdcde] overflow-x-clip mobL:h-screen dark:bg-[#141b3f] dark:text-white;
+	}
+}
+
+@layer utilities {
+	.dark-right-fade {
+		background: linear-gradient(
+			to right,
+			rgba(255, 255, 255, 0),
+			#141b3f 90%
+		) !important;
+	}
+	.dark-left-fade {
+		background: linear-gradient(to right, #141b3f 10%, rgba(255, 255, 255, 0));
+	}
+	.dark-img-fade {
+		background: linear-gradient(rgba(255, 255, 255, 0), #141b3f 60%) !important;
+		height: 200px;
+		z-index: 99999 !important;
+	}
+	.project-link-bg {
+		background: linear-gradient(rgba(0, 0, 0, 0.5), black) !important;
+	}
+}
+
+/* Inside a global CSS file */
+@keyframes fade-up {
+	from {
+		opacity: 0;
+		transform: translateY(1000px);
+		transform: scale(0.9);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+		transform: scale(1);
+	}
+}
+@keyframes slide-right {
+	from {
+		opacity: 0;
+		transform: translateX(-100%);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+@keyframes slide-left {
+	from {
+		opacity: 0;
+		transform: translateX(100%);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+.slide-left,
+.hero-slide-left,
+.slideLinks-slide-right {
+	animation-name: slide-right;
+	animation-duration: 1s;
+	animation-fill-mode: forwards;
+	animation-timing-function: ease-in;
+	animation-delay: 0.3s;
+}
+.hero-slide-left {
+	animation-delay: 0.5s;
+}
+.slideLinks-slide-right {
+	animation-delay: 0.1s;
+}
+
+.staticLink-cont > * {
+	animation-name: slide-right;
+}
+
+.skills-cont > *,
+.scroll-fade-up,
+.education-btn-cont > *,
+.scroll-slide-right,
+.scroll-slide-left,
+.staticLink-cont > *:not(:first-of-type) {
+	animation-timeline: view();
+	animation-range: entry 0% cover 25%;
+	animation-fill-mode: both;
+	animation-duration: 1s;
+}
+.skills-cont > *:nth-child(odd) {
+	animation-name: slide-right;
+}
+.skills-cont > *:nth-child(even) {
+	animation-name: slide-left;
+}
+
+.staticLink-cont > * {
+	animation-name: slide-right;
+	animation-range: entry 0% cover 10% !important;
+}
+
+.education-btn-cont > * {
+	animation-name: fade-up;
+}
+
+.scroll-fade-up {
+	animation-name: fade-up;
+	animation-range: entry 0% cover 50% !important;
+}
+
+.scroll-slide-right {
+	animation-name: slide-right;
+}
+
+.scroll-slide-left {
+	animation-name: slide-left;
+}
+
+.type-animation {
+	font-size: 48px;
+	white-space: pre-line;
+	height: 216px;
+	display: block;
+	font-family: "Playfair Display", serif;
+	font-weight: bolder;
+}
+
+.img-fade {
+	background: linear-gradient(rgba(255, 255, 255, 0), #dbdcde 60%);
+	height: 200px;
+	z-index: 999 !important;
+}
+
+.overallSlideCont:hover .slideConts {
+	animation-play-state: paused;
+}
+
+.left-fade {
+	background: linear-gradient(to right, #dbdcde 10%, rgba(255, 255, 255, 0));
+}
+
+.right-fade {
+	background: linear-gradient(to right, rgba(255, 255, 255, 0), #dbdcde 90%);
+}
+
+#home > .overallSlideCont {
+	margin: 0 !important;
+}
+
+#my-hero-pic::after {
+	content: "";
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	background: linear-gradient(white, red);
+}
+
+#scroll-btn {
+	background-color: transparent !important;
+}
+
+@media (min-height: 670px) {
+	aside {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+}
+
+body.dark .custom-button {
+	border-color: white;
+}
+
+body.dark .custom-button:hover {
+	color: #141b3f;
+}
+
+body.dark .custom-button:active {
+	color: black;
+}
+
+body.dark .custom-button:hover .custom-icon {
+	color: #141b3f;
+}
