@@ -14,8 +14,8 @@ export default function Work() {
 					VERY FEW OF MY WORK?
 				</h2>
 			</div>
-			<div className=" flex justify-end items-center w-full">
-				<a href="https://github.com/LissaNg03" target="_blank" className="">
+			<div className="flex justify-end items-center w-full">
+				<a href="https://github.com/LissaNg03" target="_blank">
 					more... on Github
 				</a>
 			</div>
