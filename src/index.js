@@ -92,51 +92,51 @@ function LocalAPI() {
 				{
 					name: "TAILOR SITE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
-					backgroundImg: "/images/pexels-athena-2180883.jpg",
+					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
 				},
 				{
 					name: "GLINT SITE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
-					backgroundImg: "/images/pexels-athena-2180883.jpg",
+					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
 				},
 				{
 					name: "QUIZ SITE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
-					backgroundImg: "/images/QuizWebsite.png",
+					backgroundImg: `${import.meta.env.BASE_URL}images/QuizWebsite.png",
 				},
 			],
 			intermediate: [
 				{
 					name: "WEATHER APP",
 					link: "https://lissang03.github.io/weather-app/",
-					backgroundImg: "/images/weather-app.jpg",
+					backgroundImg: `${import.meta.env.BASE_URL}images/weather-app.jpg`,
 				},
 				{
 					name: "ECOMMERCE SITE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
-					backgroundImg: "/images/pexels-athena-2180883.jpg",
+					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
 				},
 				{
 					name: "HOUSE DESIGNS",
 					link: "https://architecturepreview.netlify.app",
-					backgroundImg: "/images/architectural_preview.png",
+					backgroundImg: `${import.meta.env.BASE_URL}images/architectural_preview.png",
 				},
 			],
 			expert: [
 				{
 					name: "WORLDQUIZ SITE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
-					backgroundImg: "/images/pexels-athena-2180883.jpg",
+					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
 				},
 				{
 					name: "NETFLIX CLONE",
 					link: "https://lissang03.github.io/netflix-clone/",
-					backgroundImg: "/images/netflix-clone.jpg",
+					backgroundImg: `${import.meta.env.BASE_URL}images/netflix-clone.jpg`,
 				},
 				{
 					name: "INSTAGRAM CLONE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
-					backgroundImg: "/images/pexels-athena-2180883.jpg",
+					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
 				},
 			],
 		},

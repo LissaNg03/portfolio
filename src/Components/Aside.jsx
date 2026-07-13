@@ -10,7 +10,7 @@ export default function Aside() {
 			<ThemeSwitch />
 			<img
 				className="rounded-full w-[150px] h-[150px] object-cover align-top"
-				src="/images/ChatGPT Image Apr 9, 2025, 11_21_49 PM.png"
+				src={`${import.meta.env.BASE_URL}images/ChatGPT Image Apr 9, 2025, 11_21_49 PM.png`}
 				alt="Profile Photo"
 			/>
 			<h2 className="font-bold font-heading">Lisakhanya Ngwendu</h2>
