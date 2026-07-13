@@ -2,11 +2,12 @@
 
 import React from "react";
 import Button from "./Button";
+import { FaArrowRight } from "react-icons/fa";
 export default function ProjectLink({ name, link, bgImg }) {
 	function visitLink() {
 		window.open(link, "_blank");
 	}
-  
+
 	return (
 		<div className="mobL:aspect-square rounded-sm overflow-hidden group/cont flex flex-col items-center justify-between p-8 max-mobXL:p-4 bg-pink-500 max-mobL:h-fit max-mobL:flex-row gap-2 relative">
 			<div className=" project-link-bg overflow-hidden  w-full h-full absolute left-0 top-0 z-[1]"></div>
@@ -27,7 +28,7 @@ export default function ProjectLink({ name, link, bgImg }) {
 					<span>
 						VISIT <span className="max-mobL:hidden">SITE</span>
 					</span>
-					<i className="max-mobL:hidden fas fa-arrow-right"></i>
+					<FaArrowRight className="max-mobL:hidden" />
 					<span className="bg-[#dbdcde]  h-0 absolute bottom-0 left-0 w-full transform transition-all duration-300 inline-block group-hover:h-full z-[-10]"></span>
 				</button>
 			</div>

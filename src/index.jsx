@@ -1,7 +1,7 @@
 /** @format */
 
 import React from "react";
-
+import { FaWhatsapp, FaTiktok, FaGithub, FaLinkedin } from "react-icons/fa";
 function LocalAPI() {
 	const localAPI = {
 		navLinks: ["home", "about", "skills", "education", "work", "contact"],
@@ -50,25 +50,25 @@ function LocalAPI() {
 		SocialLinks: [
 			{
 				link: "https://wa.me/27737127409",
-				iconClassName: "fa-brands fa-whatsapp",
+				icon: <FaWhatsapp />,
 				platformName: "WhatsApp",
 				color: "green",
 			},
 			{
 				link: "https://www.tiktok.com/@lissa_ng03?lang=en",
-				iconClassName: "fa-brands fa-tiktok",
+				icon: <FaTiktok />,
 				platformName: "TikTok",
 				color: "black",
 			},
 			{
 				link: "https://github.com/LissaNg03?tab=repositories",
-				iconClassName: "fa-brands fa-github",
+				icon: <FaGithub />,
 				platformName: "GitHub",
 				color: "black",
 			},
 			{
 				link: "https://www.linkedin.com/in/lisakhanya-ng-90109b26b/",
-				iconClassName: "fa-brands fa-linkedin",
+				icon: <FaLinkedin />,
 				platformName: "LinkedIn",
 				color: "blue",
 			},
@@ -128,16 +128,12 @@ function LocalAPI() {
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
 					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
 				},
+
 				{
-					name: "WORLDQUIZ SITE",
-					link: "https://lissang03.github.io/QuizSiteByLissa/",
-					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
+					name: "NETFLIX CLONE",
+					link: "https://lissang03.github.io/netflix-clone/",
+					backgroundImg: `${import.meta.env.BASE_URL}images/netflix-clone.jpg`,
 				},
-				// {
-				// 	name: "NETFLIX CLONE",
-				// 	link: "https://lissang03.github.io/netflix-clone/",
-				// 	backgroundImg: `${import.meta.env.BASE_URL}images/netflix-clone.jpg`,
-				// },
 				{
 					name: "INSTAGRAM CLONE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",

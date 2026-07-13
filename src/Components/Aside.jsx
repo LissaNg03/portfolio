@@ -14,7 +14,7 @@ export default function Aside() {
 				alt="Profile Photo"
 			/>
 			<h2 className="font-bold font-heading">Lisakhanya Ngwendu</h2>
-			<p className="text-[dodgerblue] text-center">FrontEnd Developer</p>
+			<p className="text-orange-500 text-center">FrontEnd Developer</p>
 			<Nav />
 			<Footer />
 		</aside>
