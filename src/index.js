@@ -102,7 +102,7 @@ function LocalAPI() {
 				{
 					name: "QUIZ SITE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
-					backgroundImg: `${import.meta.env.BASE_URL}images/QuizWebsite.png",
+					backgroundImg: `${import.meta.env.BASE_URL}images/QuizWebsite.png`,
 				},
 			],
 			intermediate: [
@@ -119,7 +119,7 @@ function LocalAPI() {
 				{
 					name: "HOUSE DESIGNS",
 					link: "https://architecturepreview.netlify.app",
-					backgroundImg: `${import.meta.env.BASE_URL}images/architectural_preview.png",
+					backgroundImg: `${import.meta.env.BASE_URL}images/architectural_preview.png`,
 				},
 			],
 			expert: [
