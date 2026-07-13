@@ -129,10 +129,15 @@ function LocalAPI() {
 					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
 				},
 				{
-					name: "NETFLIX CLONE",
-					link: "https://lissang03.github.io/netflix-clone/",
-					backgroundImg: `${import.meta.env.BASE_URL}images/netflix-clone.jpg`,
+					name: "WORLDQUIZ SITE",
+					link: "https://lissang03.github.io/QuizSiteByLissa/",
+					backgroundImg: `${import.meta.env.BASE_URL}images/pexels-athena-2180883.jpg`,
 				},
+				// {
+				// 	name: "NETFLIX CLONE",
+				// 	link: "https://lissang03.github.io/netflix-clone/",
+				// 	backgroundImg: `${import.meta.env.BASE_URL}images/netflix-clone.jpg`,
+				// },
 				{
 					name: "INSTAGRAM CLONE",
 					link: "https://lissang03.github.io/QuizSiteByLissa/",
