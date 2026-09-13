@@ -118,7 +118,7 @@ function LocalAPI() {
 				},
 				{
 					name: "HOUSE DESIGNS",
-					link: "https://architecturepreview.netlify.app",
+					link: "https://architecturalpreview.netlify.app/",
 					backgroundImg: `${import.meta.env.BASE_URL}images/architectural_preview.png`,
 				},
 			],
